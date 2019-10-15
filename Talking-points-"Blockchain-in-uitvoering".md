@@ -34,5 +34,6 @@
 1. Humans (the big red button)
 2. Answering "How is this different from what we're doing now?"
 3. Working with actual users (model developers/end users)
+4. "Blockchain" in uitvoering
 
 
